@@ -1,0 +1,13 @@
+{
+ "hash": "dfb171bacb23ea13",
+ "id": "c04_winter_waiting",
+ "model": "gemini-omni-1.1-flash",
+ "prompt": "Very slow contemplative push-in across stark white winter shore snow and dark inky water; sparse light snowflakes drift gently past the snow-dusted jetty while the slightly stooped woman, wrapped in a dark charcoal shawl over her faded muted slate-blue dress hem, stands motionless facing the horizon as cold coastal air stirs the hem of her shawl and her breath drifts faintly pale. Faded, hand-tinted memory; minimalist tactile 2D ink-and-charcoal wash animation on textured warm off-white archival paper (#EFECE4), earthy sepia (#6B5344, #8C735B), deep espresso brown (#2B1E17), stark inky black (#14100E), and misty pale blue washes (#C8D6DE), with a single muted slate-blue tint (#5A7385) strictly on the woman's dress; vast negative space, slow steady contemplative camera, delicate subtle organic motion, soft overcast coastal mist light. Strictly no text, no letters, no numbers, no captions, no borders.",
+ "seconds": 8,
+ "resolution": "720p",
+ "aspect_ratio": "16:9",
+ "first_frame": "assets\\gen\\images\\s06_winter_snow.jpg",
+ "last_frame": "",
+ "refs": [],
+ "interaction_id": "v1_ChdtQUVGYTk3RU51TGR5dE1Qc2JhZnFRMBIXbUFFRmE5N0VOdUxkeXRNUHNiYWZxUTA"
+}

@@ -1,0 +1,13 @@
+{
+ "hash": "8fac63a7d4d124f0",
+ "id": "c02_skiff_rowing",
+ "model": "gemini-omni-1.1-flash",
+ "prompt": "Slow steady wide camera holding on the weathered wooden jetty; the young woman in her muted slate-blue dress stands still on the left pier edge clutching the tiny off-white paper boat as the man in the deep espresso-brown coat steps cleanly into the narrow wooden skiff and rows quietly toward the right with unhurried oar strokes, delicate ink ripples trailing behind the stern as oarsman and skiff recede gradually until disappearing softly into luminous pale sepia mist. Faded, hand-tinted memory; minimalist tactile 2D ink-and-charcoal wash animation on textured warm off-white archival paper (#EFECE4), earthy sepia (#6B5344, #8C735B), deep espresso brown (#2B1E17), stark inky black (#14100E), and misty pale blue washes (#C8D6DE), with a single muted slate-blue tint (#5A7385) strictly on the woman's dress; vast negative space, slow steady contemplative camera, delicate subtle organic motion, soft overcast coastal mist light. Strictly no text, no letters, no numbers, no captions, no borders.",
+ "seconds": 8,
+ "resolution": "720p",
+ "aspect_ratio": "16:9",
+ "first_frame": "assets\\gen\\images\\s03_skiff_departure.jpg",
+ "last_frame": "",
+ "refs": [],
+ "interaction_id": "v1_ChdmZ0VGYTdPRUVlQ0Z5dE1QNzZQcjJBMBIXZmdFRmE3T0VFZUNGeXRNUDc2UHIyQTA"
+}

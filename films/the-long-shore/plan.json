@@ -1,0 +1,81 @@
+{
+  "title": "The Long Shore",
+  "slug": "the-long-shore",
+  "logline": "After a tall man in an espresso coat rows out into luminous coastal mist from beneath a solitary crooked willow, a young girl in a muted slate-blue dress returns along the long embankment across girlhood, autumn gusts, twilight rain, stark winter snow, and bent old age—until the sea recedes into a vast glassy tidal flat where she finds his half-buried rowboat and memory reunites them in the pale light.",
+  "duration": 120.0,
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "sub": 1,
+  "budget_usd": 1.0,
+  "render_hours": 2.0,
+  "picture": "code",
+  "poster": 115.5,
+  "prebuild": ["python audio.py"],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 14.0,
+      "what": "The Two Silhouettes & The Willow: Extreme wide embankment under vast pale sky and glassy water; a tall man in an espresso coat kneels beside a crooked willow to touch a little girl in a muted slate-blue dress and unties a weathered wooden rowboat.",
+      "method": "code",
+      "why": "Pure deterministic hand-drawn Bezier ink and stippled charcoal wash animation keeps tiny silhouette proportions crisp and flicker-free across vast negative space."
+    },
+    {
+      "id": "s02",
+      "start": 14.0,
+      "end": 28.0,
+      "what": "Departure into Mist: She stands tiny beneath the willow as he rows out into luminous sepia mist with rhythmic oar strokes, mirrored reflections, and concentric ink ripples that slowly flatten back into mirror-glass.",
+      "method": "code",
+      "why": "Exact rhythmic oar physics, mirrored silhouette ripple distortion, and decelerating concentric ink ripples are seamless and zero-cost in Canvas 2D."
+    },
+    {
+      "id": "s03",
+      "start": 28.0,
+      "end": 42.0,
+      "what": "Autumn Headwind: Sweeping sepia leaves and wind-bent willow fronds; an older girl in a fluttering slate-blue dress pedals a minimalist ink bicycle uphill along the embankment and stops beside the willow to watch empty water.",
+      "method": "code",
+      "why": "Deterministic bicycle crank/spoke rotation locked to uphill embankment distance and multi-vertex wind-fluttering dress physics require procedural animation."
+    },
+    {
+      "id": "s04",
+      "start": 42.0,
+      "end": 56.0,
+      "what": "Rain & Glassy Dusk: Deep sepia twilight wash and fine diagonal ink rain pricking expanding rings on the mirror bay; a young woman in a longer slate-blue dress stands beside her parked bicycle under the willow as distant ink birds cross high sky.",
+      "method": "code",
+      "why": "Coordinated rain streaks, water impact ring spawns, twilight color shift, and distant ink birds execute deterministically from t with mulberry32."
+    },
+    {
+      "id": "s05",
+      "start": 56.0,
+      "end": 70.0,
+      "what": "Stark Winter Snow: Stark off-white snowfield against deep inky water and immense pale-blue sky; multi-plane drifting snow; middle-aged woman wrapped in a dark shawl over her faded slate-blue hem pushes her bike through snow leaving dark footprints to the snow-crusted willow.",
+      "method": "code",
+      "why": "High-contrast stark snow/inky-water ink wash, multi-plane seeded snow, and persistent footprint trail along the dike spline stay crisp in pure code."
+    },
+    {
+      "id": "s06",
+      "start": 70.0,
+      "end": 84.0,
+      "what": "Spring Thaw & Aging: Mist lifts off melting shore ice; a frail white-haired elderly woman stooped in a dark coat over her faded slate-blue dress walks slowly with a wooden cane toward the gnarled willow while the sea tide begins pulling far back.",
+      "method": "code",
+      "why": "Continuous age-parameterized character posture, slow cane gait, lifting mist washes, and receding shoreline geometry are smoothly keyed to t."
+    },
+    {
+      "id": "s07",
+      "start": 84.0,
+      "end": 106.0,
+      "what": "The Receded Sea & Reunion: Tide vanished into a boundless glassy tidal flat with swaying reeds; she walks out, finds the half-buried weathered rowboat, rests her hand on the bow, climbs in and curls down—slate-blue dress the single heartbeat of color—then mist swirls, the man walks from horizon light, she rises young again, runs into his arms, and both walk together into luminous pale light.",
+      "method": "code",
+      "why": "Seamless multi-beat metamorphosis from elder repose to youthful reunion without cuts or AI morph artifacts demands continuous code-rig choreography."
+    },
+    {
+      "id": "s08",
+      "start": 106.0,
+      "end": 120.0,
+      "what": "Coda & Title: Empty embankment and crooked willow over calm mirror water; a single dark leaf drifts down to touch the surface sending one fading concentric ripple; off-center Instrument Serif title THE LONG SHORE appears in negative sky space and fades softly to warm archival paper grain.",
+      "method": "code",
+      "why": "Exact minimalist typography, single-leaf ripple physics, and gentle fade onto 12 fps textured off-white paper grain belong cleanly to code."
+    }
+  ]
+}

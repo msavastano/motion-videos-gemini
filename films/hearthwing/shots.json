@@ -1,0 +1,37 @@
+{
+  "image_model": "gemini-nano-banana-2.1",
+  "video_model": "gemini-omni-1.1-flash",
+  "aspect_ratio": "16:9",
+  "image_size": "2K",
+  "video_resolution": "720p",
+  "clip_seconds": 6,
+  "style": "Hand-painted Studio Ghibli theatrical anime background gouache painting in the tradition of Princess Mononoke and Castle in the Sky, visible matte gouache brushwork, layered mineral pigments, crisp atmospheric depth, warm sunlit highlights and cool tinted shadows, widescreen 16:9 composition, NO text, NO people, NO dragons, NO creatures, empty open sky room for foreground 2D animation.",
+  "video_style": "Steady, deliberate camera. No text or captions on screen.",
+  "images": [
+    {
+      "id": "bg_dawn",
+      "prompt": "Vast high-altitude winter volcanic caldera and distant snow-dusted jagged mountain peaks at first light of dawn, pale apricot-gold glow along the low horizon (#f4c28c), slate-violet morning mist (#4d4a68) pooling in the deep valley below, wide luminous pale sky across the upper two-thirds, serene monumental atmosphere, background plate."
+    },
+    {
+      "id": "bg_valley",
+      "prompt": "Sweeping aerial high-altitude view looking down across a vast alpine mountain valley in crisp clear morning light, patchwork of snow-dusted meadows, deep spruce-green cedar forests (#2c5045), a winding silver glacial river, distant sunlit pale rock peaks (#e8d8be), bright clear morning sky (#6ca6d9) with a massive towering cream-and-slate cumulus storm bank rising along the far right horizon, background plate."
+    },
+    {
+      "id": "bg_storm",
+      "prompt": "Inside a colossal winter alpine thunderstorm sky, towering sculpted churning thunderhead clouds painted in deep slate-blue (#232d42) and midnight indigo (#161c2e) with cold silver-blue interior light pockets, dramatic diagonal atmospheric gloom, open turbulent central channel for a foreground flying creature, background plate."
+    },
+    {
+      "id": "bg_storm_break",
+      "prompt": "High above the sunlit upper deck of a massive roiling sea of sculpted cream-and-lilac storm clouds, dramatic golden late-afternoon sunbeams breaking diagonally across the billowing cloud tops, crisp deep cobalt sky above with wispy high cirrus clouds, exhilarating sense of altitude and relief, background plate."
+    },
+    {
+      "id": "bg_dusk_wide",
+      "prompt": "Breathtaking extreme wide panorama of a vast jagged winter mountain range fading into infinite distance at deep twilight, glowing apricot horizon (#ef9d6c) grading upward through dusty rose into deep plum-violet dusk sky (#5d4973), dense violet-blue fog filling the bottomless gorges below, one distant dark rocky crag silhouette on the left third, profound quiet loneliness, background plate."
+    },
+    {
+      "id": "bg_night",
+      "prompt": "Vast nocturnal sea of sculpted indigo and muted lilac clouds (#141b33, #323c63) illuminated from above by a large crisp luminous full moon in the upper right quadrant, pale silver-blue moonlit cloud edges (#9eb6e0), delicate scattered winter stars across the deep indigo sky, dark jagged distant mountain ridge silhouettes along the very bottom edge, sweeping open night sky, background plate."
+    }
+  ],
+  "clips": []
+}

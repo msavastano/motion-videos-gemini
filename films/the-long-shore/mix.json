@@ -1,0 +1,22 @@
+{
+  "duration": 120,
+  "loudness": -14,
+  "true_peak": -1,
+  "out": "out/mix.wav",
+  "stems": [
+    {
+      "id": "music",
+      "file": "audio/music/take3_rubato_cello.mp3",
+      "from": 0,
+      "dur": 120,
+      "gain_db": -2.5,
+      "fade_in": 0.4,
+      "fade_out": 2.0
+    },
+    {
+      "id": "ambient_foley",
+      "file": "audio/ambient_foley.wav",
+      "gain_db": 2.0
+    }
+  ]
+}

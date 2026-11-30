@@ -1,0 +1,13 @@
+{
+ "hash": "9df6507c0c75e565",
+ "id": "c06_boat_rest",
+ "model": "gemini-omni-1.1-flash",
+ "prompt": "Steady locked-off medium-wide camera in soft coastal mist light; beside the weathered wooden rowboat resting on smooth wet tidal sand, the white-haired older woman in her dark coat and muted slate-blue dress rests one hand gently on the wooden bow, steps carefully over the gunwale into the boat, and sits tucked comfortably on the wooden bench inside the hull looking calmly out into the soft mist. Faded, hand-tinted memory; minimalist tactile 2D ink-and-charcoal wash animation on textured warm off-white archival paper (#EFECE4), earthy sepia (#6B5344, #8C735B), deep espresso brown (#2B1E17), stark inky black (#14100E), and misty pale blue washes (#C8D6DE), with a single muted slate-blue tint (#5A7385) strictly on the woman's dress; vast negative space, slow steady contemplative camera, delicate subtle organic motion, soft overcast coastal mist light. Strictly no text, no letters, no numbers, no captions, no borders.",
+ "seconds": 8,
+ "resolution": "720p",
+ "aspect_ratio": "16:9",
+ "first_frame": "assets\\gen\\images\\s11_rowboat_curl.jpg",
+ "last_frame": "",
+ "refs": [],
+ "interaction_id": "v1_Chdld0lGYS1LZ0lydlJpTE1QbHRYdnVBbxIXZXdJRmEtS2dJcnZSaUxNUGx0WHZ1QW8"
+}

@@ -1,0 +1,15 @@
+{
+ "hash": "78e9b9eda85b6567",
+ "id": "c07_reunion_rise",
+ "model": "gemini-omni-1.1-flash",
+ "prompt": "Slow luminous ease-in as pale coastal mist swirls softly around the stranded wooden rowboat; the calm silhouette of the man in his deep espresso-brown coat walks gently forward out of the bright misty distance while the figure curled in the hull slowly rises\u2014transformed gracefully into the young woman from <IMAGE_REF_0> in her flowing muted slate-blue dress\u2014stepping lightly out onto the wet sand to face him. Faded, hand-tinted memory; minimalist tactile 2D ink-and-charcoal wash animation on textured warm off-white archival paper (#EFECE4), earthy sepia (#6B5344, #8C735B), deep espresso brown (#2B1E17), stark inky black (#14100E), and misty pale blue washes (#C8D6DE), with a single muted slate-blue tint (#5A7385) strictly on the woman's dress; vast negative space, slow steady contemplative camera, delicate subtle organic motion, soft overcast coastal mist light. Strictly no text, no letters, no numbers, no captions, no borders.",
+ "seconds": 8,
+ "resolution": "720p",
+ "aspect_ratio": "16:9",
+ "first_frame": "assets\\gen\\images\\s12_reunion_mist.jpg",
+ "last_frame": "",
+ "refs": [
+  "assets\\gen\\images\\s13_walk_into_light.jpg"
+ ],
+ "interaction_id": "v1_Chd2QUVGYS1mYURZX1NpTE1QMUl6d3FBbxIXdkFFRmEtZmFEWV9TaUxNUDFJendxQW8"
+}

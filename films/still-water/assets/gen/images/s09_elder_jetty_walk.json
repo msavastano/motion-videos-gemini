@@ -1,0 +1,12 @@
+{
+ "hash": "2ec8cc93baec09c0",
+ "id": "s09_elder_jetty_walk",
+ "model": "gemini-nano-banana-2.1",
+ "prompt": "Long wide side-angle view spanning the full snow-free, bare weathered dark espresso wooden jetty (#2B1E17, #6B5344) from the first reference image, seventy-five percent of the frame dominated by an immense pale-blue and warm off-white sky (#C8D6DE, #EFECE4) above calm glassy coastal water. Years later in mild overcast light, the woman from the second reference image\u2014now much older, a frail elderly woman with white hair swept neatly up and stooped shoulders\u2014wearing a long open dark espresso-charcoal coat (#2B1E17, #14100E) over her faded muted slate-blue dress (#5A7385), the single quiet muted accent, walks slowly mid-way down the long empty pier leaning on a slender weathered wooden cane. Approved first_frame still and hero anchor plate for the elderly woman.\n\nStyle: Faded, hand-tinted memory brought gently to life; minimalist tactile 2D ink-and-charcoal wash animation on textured warm off-white archival paper (#EFECE4); restrained monochrome palette of earthy sepia (#6B5344, #8C735B), deep espresso brown (#2B1E17), stark inky black (#14100E), and misty pale blue washes (#C8D6DE); vast unbroken negative space of pale sky, glassy water, or winter snow dwarfing small human figures; delicate charcoal shadow smudges and fine hand-drawn ink linework; soft diffused overcast coastal mist light; strictly no text, no letters, no numbers, no logos, no borders, no frames.",
+ "aspect_ratio": "16:9",
+ "image_size": "2K",
+ "refs": [
+  "assets/gen/images/s01_jetty_wide.jpg",
+  "assets/gen/images/s06_winter_snow.jpg"
+ ]
+}

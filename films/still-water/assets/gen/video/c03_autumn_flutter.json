@@ -1,0 +1,13 @@
+{
+ "hash": "9d6f52a466c01042",
+ "id": "c03_autumn_flutter",
+ "model": "gemini-omni-1.1-flash",
+ "prompt": "Slow, unhurried lateral camera drift along the weathered wooden jetty; brisk autumn wind ripples the skirt of the woman's muted slate-blue dress and sweeps sparse dry sepia leaves across the dark water as she bends calmly to set the small dark lantern with its faint pale cream glow down onto the wooden pier end beside the tall timber piling, then straightens into quiet stillness. Faded, hand-tinted memory; minimalist tactile 2D ink-and-charcoal wash animation on textured warm off-white archival paper (#EFECE4), earthy sepia (#6B5344, #8C735B), deep espresso brown (#2B1E17), stark inky black (#14100E), and misty pale blue washes (#C8D6DE), with a single muted slate-blue tint (#5A7385) strictly on the woman's dress; vast negative space, slow steady contemplative camera, delicate subtle organic motion, soft overcast coastal mist light. Strictly no text, no letters, no numbers, no captions, no borders.",
+ "seconds": 8,
+ "resolution": "720p",
+ "aspect_ratio": "16:9",
+ "first_frame": "assets\\gen\\images\\s04_autumn_wind.jpg",
+ "last_frame": "",
+ "refs": [],
+ "interaction_id": "v1_Chdmd0VGYTczRkxzZXNpTE1QdnZPOWtRNBIXZndFRmE3M0ZMc2VzaUxNUHZ2TzlrUTQ"
+}

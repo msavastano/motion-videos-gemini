@@ -1,0 +1,14 @@
+{
+  "name": "shatter-run-neon-wireframe-manga",
+  "version": "2.1.0",
+  "tag": "v2.1-wallrun-rules-ui",
+  "previous_snapshot": "../neon-wireframe-runner-v1",
+  "date": "2026-11-26",
+  "new_rules": [
+    "Katana Shatter-Cut (J / Left-Click) with Just-Frame hit-stop, slashable Crystal Barriers & Sentry Drones, and Glass Cannon Energy Slash Waves",
+    "Wireframe Phase-Blink (Q / Right-Click) phasing through solid trains & obstacles at Aging Integrity cost, fueling Act II Glass Cannon Risk-Reward Stance (2x multiplier, 3x near-miss Climax, ranged katana waves)",
+    "Playable Oni Titan Boss Duel with parryable Crimson Energy Cores (3 deflections -> Titan Stagger -> Center-Lane Finisher Holo-Ramp -> Revenge Climax Shatter)",
+    "Skyscraper Wall-Runs (Left from Lane 0 or Right from Lane 2 while airborne) along glowing neon corridor billboards with 22-degree camera tilt, speed boost, and Wall-Kick flips",
+    "In-Game Rules & Controls Modal (H / ? button on Title, Pause, and HUD)"
+  ]
+}

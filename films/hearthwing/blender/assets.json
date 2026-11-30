@@ -1,0 +1,27 @@
+{
+  "tex_default": 1024,
+  "models": {
+    "dragon": {
+      "folder": "golden-five-claw-chinese-dragon",
+      "collection": "Golden five claw chinese dragon",
+      "tex": 2048
+    },
+    "wing": {
+      "folder": "classic-dragon-wing",
+      "collection": "Classic Dragon Wing",
+      "tex": 2048
+    },
+    "lantern_temple": {
+      "folder": "japanese-temple-stone-lantern",
+      "collection": "Japanese Temple - Stone Lantern",
+      "tex": 1024
+    },
+    "lantern_toro": {
+      "folder": "japanese-stone-toro-lantern",
+      "collection": "Japanese Stone Toro Lantern",
+      "tex": 1024
+    }
+  },
+  "materials": {},
+  "hdrs": {}
+}

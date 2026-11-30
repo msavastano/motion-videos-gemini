@@ -1,0 +1,9 @@
+{
+ "hash": "5f7c4678e3cb152f",
+ "id": "bg_storm_break",
+ "model": "gemini-nano-banana-2.1",
+ "prompt": "High above the sunlit upper deck of a massive roiling sea of sculpted cream-and-lilac storm clouds, dramatic golden late-afternoon sunbeams breaking diagonally across the billowing cloud tops, crisp deep cobalt sky above with wispy high cirrus clouds, exhilarating sense of altitude and relief, background plate.\n\nStyle: Hand-painted Studio Ghibli theatrical anime background gouache painting in the tradition of Princess Mononoke and Castle in the Sky, visible matte gouache brushwork, layered mineral pigments, crisp atmospheric depth, warm sunlit highlights and cool tinted shadows, widescreen 16:9 composition, NO text, NO people, NO dragons, NO creatures, empty open sky room for foreground 2D animation.",
+ "aspect_ratio": "16:9",
+ "image_size": "2K",
+ "refs": []
+}

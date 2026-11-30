@@ -1,0 +1,9 @@
+{
+ "hash": "17e5edacf5e70188",
+ "id": "bg_dusk_wide",
+ "model": "gemini-nano-banana-2.1",
+ "prompt": "Breathtaking extreme wide panorama of a vast jagged winter mountain range fading into infinite distance at deep twilight, glowing apricot horizon (#ef9d6c) grading upward through dusty rose into deep plum-violet dusk sky (#5d4973), dense violet-blue fog filling the bottomless gorges below, one distant dark rocky crag silhouette on the left third, profound quiet loneliness, background plate.\n\nStyle: Hand-painted Studio Ghibli theatrical anime background gouache painting in the tradition of Princess Mononoke and Castle in the Sky, visible matte gouache brushwork, layered mineral pigments, crisp atmospheric depth, warm sunlit highlights and cool tinted shadows, widescreen 16:9 composition, NO text, NO people, NO dragons, NO creatures, empty open sky room for foreground 2D animation.",
+ "aspect_ratio": "16:9",
+ "image_size": "2K",
+ "refs": []
+}

@@ -1,0 +1,21 @@
+{
+  "model": "lyria-3-pro-preview",
+  "takes": [
+    {
+      "id": "take1_willow_waltz",
+      "prompt": "Instrumental, no vocals, no drums, no percussion. Sparse, deeply intimate hand-tinted chamber film score at 68 BPM in a slow meditative 3/4 waltz pulse in D minor resolving tenderly to D major. Close-mic solo felt piano with soft hammer warmth and subtle vinyl and wooden room tone, paired with an expressive solo cello. Structure over 120 seconds: 0-28 seconds delicate, unhurried solo felt piano with generous open space between phrases, fading gently around 24-28 seconds into mirror stillness; 28-56 seconds expressive solo cello enters quietly with wind-like bowed longing and lyrical forward motion beneath sparse piano chords, softening into twilight rain calm around 48-56 seconds; 56-84 seconds austere winter hush with exposed high-and-mid piano notes and fragile sul-tasto cello sustain, shifting to hesitant warm low cello breath around 70-84 seconds; 84-106 seconds quiet suspended cello stillness 84-94 seconds blooming into a luminous, forgiving D major harmonic swell 94-106 seconds; 106-120 seconds stripping back to solitary single felt piano notes fading completely into silence by 119 seconds."
+    },
+    {
+      "id": "take2_embankment_cycle",
+      "prompt": "Instrumental, no vocals, no drums, no percussion. Poetic minimalist acoustic duet at 70 BPM in a gentle, steady cycling 3/4 waltz pulse in E minor modulating warmly to E major. Muted solo felt piano with soft pedal warmth, expressive lyrical solo cello, and subtle intimate wooden room and vinyl patina. Structure over 120 seconds: 0-28 seconds fragile three-beat felt piano motif with unhurried breathing pauses, thinning softly at 25-28 seconds; 28-56 seconds steady gentle piano arpeggio motion supporting a singing solo cello melody rising like autumn coastal wind and settling calmly under evening dusk; 56-84 seconds bare sparse piano chords and quiet sustained cello harmonics evoking stark winter snow and slow spring thaw; 84-106 seconds hushed pause 84-94 seconds rising into an embracing, radiant E major duet swell 94-106 seconds; 106-120 seconds dissolving back to isolated single piano notes lingering and fading cleanly to silence by 119 seconds."
+    },
+    {
+      "id": "take3_rubato_cello",
+      "prompt": "Instrumental, no vocals, no drums, no percussion. Faded, nostalgic chamber score at 66 BPM with a breath-driven rubato slow waltz sway in A minor resolving peacefully to A major. Intimate solo felt piano and warm, aching solo cello recorded close in a quiet room with subtle analog vinyl warmth and natural bow-hair air. Structure over 120 seconds: 0-28 seconds tender sparse solo felt piano leaving spacious air for silence; 28-56 seconds solo cello enters low and expressive with long sustained wind-like phrasing and wistful twilight intervals; 56-84 seconds wintry restraint with thin solitary piano intervals and quiet low cello sighs as time passes; 84-106 seconds deep fragile quiet 84-94 seconds opening into a deeply moving, warm A major reunion resolution 94-106 seconds; 106-120 seconds lonely single felt piano notes echoing softly and fading completely into silence by 119 seconds."
+    },
+    {
+      "id": "take4_winter_echo",
+      "prompt": "Instrumental, no vocals, no drums, no percussion. Ultra-sparse, atmospheric minimalist film score at 67 BPM in a delicate rubato 3/4 feel in C minor resolving softly to C major. Solo felt piano with soft felt-muted transient decay, subtle vintage vinyl and room warmth, and weeping solo cello. Structure over 120 seconds: 0-28 seconds wide-spaced solitary piano notes hanging in calm coastal air; 28-56 seconds expressive solo cello weaves gently beneath cycling piano figures before settling into hushed rain dusk; 56-84 seconds stark minimalist winter stillness with sparse suspended intervals and slow hesitant movement; 84-106 seconds near-silent breath 84-94 seconds blooming gently into glowing C major unison warmth 94-106 seconds; 106-120 seconds bare single piano notes trailing peacefully into complete silence by 119 seconds."
+    }
+  ]
+}

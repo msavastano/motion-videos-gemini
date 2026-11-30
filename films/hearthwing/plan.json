@@ -1,0 +1,161 @@
+{
+  "title": "Hearthwing",
+  "slug": "hearthwing",
+  "logline": "An ancient forge-dragon wakes on a frozen volcanic rim, fights through a winter squall, and summons three younger dragons to relight the mountain beacon-shrines before midnight.",
+  "duration": 60,
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "budget_usd": 5,
+  "render_hours": 1.5,
+  "picture": "code",
+  "poster": 57.6,
+  "prebuild": [
+    "python audio.py"
+  ],
+  "shots": [
+    {
+      "id": "s01_dawn",
+      "start": 0.0,
+      "end": 13.0,
+      "what": "Movement I (Dawn: The Waking) \u2014 Continuous crane pullback on a frozen crater shrine as Kagutsu wakes, rises, and unfurls sunlit stained-glass wings.",
+      "method": "blender+image+code",
+      "images": [
+        "bg_dawn"
+      ],
+      "why": "Exact 13 s continuous crane + flicker-free cel/Line Art dragon over static painted gouache dawn sky.",
+      "blender": {
+        "frames": [
+          1,
+          312
+        ],
+        "sec_per_frame": 1.8
+      }
+    },
+    {
+      "id": "s02_valley",
+      "start": 13.0,
+      "end": 19.5,
+      "what": "Movement II-A (Morning: The High Pass) \u2014 Sweeping aerial flight as Kagutsu banks across a painted alpine valley.",
+      "method": "blender+image+code",
+      "images": [
+        "bg_valley"
+      ],
+      "why": "On-model 3D dragon banking in sunlight over parallax gouache valley plate.",
+      "blender": {
+        "frames": [
+          313,
+          468
+        ],
+        "sec_per_frame": 1.8
+      }
+    },
+    {
+      "id": "s03_cloud_entry",
+      "start": 19.5,
+      "end": 25.0,
+      "what": "Movement II-B (Into the Wall) \u2014 Tight wing/head tracking shot plunging into a towering storm cloud bank with full 3D occlusion.",
+      "method": "blender+image+code",
+      "images": [
+        "bg_valley"
+      ],
+      "why": "True 3D depth occlusion swallows wings, antlers, and body together inside sculpted cel clouds.",
+      "blender": {
+        "frames": [
+          469,
+          600
+        ],
+        "sec_per_frame": 1.8
+      }
+    },
+    {
+      "id": "s04_squall",
+      "start": 25.0,
+      "end": 32.0,
+      "what": "Movement III-A (Storm: Inside the Squall) \u2014 Fighting through dark storm clouds and snow as real 3D lightning flashes cast hard white cel rims.",
+      "method": "blender+image+code",
+      "images": [
+        "bg_storm"
+      ],
+      "why": "Real point-light lightning rim on 3D dragon mesh + layered code snow streaks.",
+      "blender": {
+        "frames": [
+          601,
+          768
+        ],
+        "sec_per_frame": 1.8
+      }
+    },
+    {
+      "id": "s05_breakthrough",
+      "start": 32.0,
+      "end": 37.0,
+      "what": "Movement III-B (Storm Breakthrough) \u2014 Punchy upward burst tearing out of the storm ceiling into golden late-day light with cel ember breath.",
+      "method": "blender+image+code",
+      "images": [
+        "bg_storm_break"
+      ],
+      "why": "3D cloud-ceiling burst + tracked cel fire ribbon pinned to dragon muzzle in code.",
+      "blender": {
+        "frames": [
+          769,
+          888
+        ],
+        "sec_per_frame": 1.8
+      }
+    },
+    {
+      "id": "s06_dusk_call",
+      "start": 37.0,
+      "end": 42.5,
+      "what": "Movement IV-A (Dusk: The Call) \u2014 Perched on a twilight cliff shrine, lighting the first brazier, lifting head to call, then 1.5 s held stillness.",
+      "method": "blender+image+code",
+      "images": [
+        "bg_dusk_wide"
+      ],
+      "why": "Controlled emotional close-up, real lantern light on dragon scales, exact ma hold.",
+      "blender": {
+        "frames": [
+          889,
+          1020
+        ],
+        "sec_per_frame": 1.8
+      }
+    },
+    {
+      "id": "s07_dusk_wide",
+      "start": 42.5,
+      "end": 47.0,
+      "what": "Movement IV-B (Hard Cut on Silence) \u2014 Extreme lonely painted mountain wide with one distant glowing shrine until three horizon sparks answer.",
+      "method": "image+code",
+      "images": [
+        "bg_dusk_wide"
+      ],
+      "why": "Pure painted gouache stillness + code-animated beacons and distant sparks; zero Blender render cost and instant emotional contrast."
+    },
+    {
+      "id": "s08_night_flight",
+      "start": 47.0,
+      "end": 60.0,
+      "what": "Movement V (Night: Flight of Lanterns) \u2014 Moonlit indigo cloud sea; Gale, Bramble, and Spark rise to join Kagutsu and sweep together relighting the mountain shrines toward the moon.",
+      "method": "blender+image+code",
+      "images": [
+        "bg_night"
+      ],
+      "why": "Multi-dragon 3D choreography, backlit moonlight cel rims, tracked golden ember streams and final title card in code.",
+      "blender": {
+        "frames": [
+          1021,
+          1332
+        ],
+        "sec_per_frame": 1.8
+      }
+    }
+  ],
+  "frames": {
+    "draft": "prep/frames_480/f%04d.png",
+    "final": "prep/frames_1080/f%04d.png",
+    "start_number": 1
+  },
+  "grade_vf": "fade=t=in:st=0:d=0.4,fade=t=out:st=59.2:d=0.8"
+}

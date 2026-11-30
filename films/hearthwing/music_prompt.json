@@ -1,0 +1,17 @@
+{
+  "model": "lyria-3-pro-preview",
+  "takes": [
+    {
+      "id": "take1_epic",
+      "prompt": "Instrumental, no vocals. Lush Japanese theatrical orchestral film score at 84 BPM in D Dorian resolving to D major pentatonic. Real acoustic symphony orchestra: resonant grand piano, sweeping warm strings, heroic French horn, expressive solo cello, and deep resonant taiko drums. Structure over 60 seconds: 0-13 seconds hushed crystalline solo piano and low trembling strings swelling gently at dawn; 13-25 seconds lyrical soaring French horn melody over sweeping strings; 25-37 seconds urgent rhythmic low strings, taiko drums, and dramatic brass building to a powerful triumphant crest at 34 seconds; 37-47 seconds sudden fragile decrescendo to solitary tender cello fading into near-silence; 47-60 seconds warm radiant return of the main French horn and full string theme soaring toward a majestic peaceful resolution."
+    },
+    {
+      "id": "take2_intimate",
+      "prompt": "Instrumental, no vocals. Poignant theatrical animated film symphony score at 80 BPM built on a warm D major pentatonic motif. Chamber strings, noble French horn, warm acoustic grand piano, subtle timpani and taiko accents. Sparse and intentional with wide dynamic contrast: quiet snow-lit piano opening 0-13 seconds, noble gliding string flight 13-25 seconds, dark tense storm ostinato with sudden bright brass breakthrough 25-37 seconds, lonely solo horn and soft piano dying away to stillness 37-47 seconds, deeply moving warm full-orchestra swell and sustained peaceful final chord 47-60 seconds."
+    },
+    {
+      "id": "take3_mythic",
+      "prompt": "Instrumental, no vocals. Cinematic fantasy orchestral tone poem at 88 BPM in modal D minor modulating to radiant D major. Deep cello drone and delicate piano awakening 0-13 seconds, noble sweeping highland strings and brass horn theme 13-25 seconds, fierce driving storm percussion and bold heroic brass surge 25-37 seconds, aching quiet solo violin and fading breath 37-47 seconds, awe-inspiring full symphonic finale with glowing horns and high shimmering strings resolving gently 47-60 seconds."
+    }
+  ]
+}

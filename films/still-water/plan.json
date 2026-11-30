@@ -1,0 +1,197 @@
+{
+  "title": "Still Water",
+  "slug": "still-water",
+  "logline": "After a man folds a small paper boat into a woman's palm and rows away into luminous sepia mist, she returns to their weathered wooden jetty across turning autumn, winter, and spring seasons—until, in old age, the tide recedes into a vast glassy flat where she finds his half-buried skiff and memory reunites them in the light.",
+  "duration": 120.0,
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "sub": 1,
+  "budget_usd": 10.0,
+  "render_hours": 2.0,
+  "picture": "code",
+  "poster": 115.5,
+  "prebuild": [
+    "python audio.py"
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 7.5,
+      "what": "Act I (The Jetty): Vast pale-blue sky and mirror-glass water dwarf two tiny silhouettes at the end of a long weathered wooden jetty—a man in an espresso-brown coat and a woman in a muted slate-blue dress; slow push-in, drifting morning mist layers, and 12 fps archival paper-grain boil.",
+      "method": "image+code",
+      "images": [
+        "s01_jetty_wide"
+      ],
+      "why": "Extreme wide composition with vast negative space and exact figure scale stays flicker-free as a painted Nano Banana plate moved in code and anchors world/costume refs."
+    },
+    {
+      "id": "s02",
+      "start": 7.5,
+      "end": 13.5,
+      "what": "Act I (The Paper Boat): Intimate ink-and-wash close-up of weathered hands; he finishes folding a small off-white paper boat and places it gently into her upturned palm beside the muted slate-blue fold of her dress.",
+      "method": "video+code",
+      "images": [
+        "s02_paper_boat_hands"
+      ],
+      "clips": [
+        "c01_paper_boat"
+      ],
+      "why": "Organic finger movement, paper folding, and subtle cloth motion require Gemini Omni 1.1 Flash started from an approved first_frame still."
+    },
+    {
+      "id": "s03",
+      "start": 13.5,
+      "end": 24.0,
+      "what": "Act I (Departure & Mirror-Glass): Wide from the jetty edge as she holds the tiny paper boat while he steps into his narrow wooden skiff and rows out into luminous sepia mist until vanishing (0–8 s clip), then ripples flatten back into mirror-glass over the final 2.5 s in code.",
+      "method": "video+code",
+      "images": [
+        "s03_skiff_departure"
+      ],
+      "clips": [
+        "c02_skiff_rowing"
+      ],
+      "why": "Natural oar strokes, wake, and gradual disappearance into sepia mist require Gemini Omni (8 s), while code smoothly settles the last ripples into unbroken mirror-glass."
+    },
+    {
+      "id": "s04",
+      "start": 24.0,
+      "end": 32.0,
+      "what": "Act II (Autumn Wind & Lantern): Back on the weathered jetty in autumn gusts; dry sepia leaves sweep across the water as her slate-blue dress flutters in vast negative space, and she sets a small lantern down on a timber piling.",
+      "method": "video+code",
+      "images": [
+        "s04_autumn_wind"
+      ],
+      "clips": [
+        "c03_autumn_flutter"
+      ],
+      "why": "Living wind flutter in dress fabric, shifting water surface, and human motion setting the lantern need Gemini Omni 1.1 Flash layered with seeded code leaves."
+    },
+    {
+      "id": "s05",
+      "start": 32.0,
+      "end": 41.0,
+      "what": "Act II (Autumn Dusk): Distant wide silhouette of the jetty under gathering sepia twilight with the small lantern resting faithfully on the piling beside her stillness; slow pullback, subtle warm lantern pulse, and seeded sepia leaves drifting past.",
+      "method": "image+code",
+      "images": [
+        "s05_autumn_lantern_wide"
+      ],
+      "why": "Architectural stillness and vast negative dusk sky read cleanly on a painted plate with slow Ken Burns drift and deterministic windblown leaves in code."
+    },
+    {
+      "id": "s06",
+      "start": 41.0,
+      "end": 49.0,
+      "what": "Act II (Deep Winter): Stark off-white snow blankets the shore against dark inky water and an immense pale-blue sky; her figure is slightly stooped now beneath a dark charcoal shawl over the faded slate-blue hem as light snow drifts.",
+      "method": "video+code",
+      "images": [
+        "s06_winter_snow"
+      ],
+      "clips": [
+        "c04_winter_waiting"
+      ],
+      "why": "Subtle living breath, shawl flutter in cold air, and organic snow depth around the stooped silhouette call for an 8 s Gemini Omni clip from an approved winter still."
+    },
+    {
+      "id": "s07",
+      "start": 49.0,
+      "end": 57.5,
+      "what": "Act II (Midwinter Silence): High-horizon distant plate reducing her dark-shawled, faded slate-hem silhouette to a quiet vertical mark between stark off-white snow and pale-blue void as multi-plane seeded snow drifts and slowly thins.",
+      "method": "image+code",
+      "images": [
+        "s07_winter_stillness"
+      ],
+      "why": "Maintains exact miniature scale against stark winter void with deterministic multi-plane snowfall and gradual thaw light-sweep in code."
+    },
+    {
+      "id": "s08",
+      "start": 57.5,
+      "end": 68.0,
+      "what": "Act II (Spring Thaw & Geese): Spring thaw lifts luminous mist bands over melting silver-sepia shore ice while a distant V-formation of ink-washed geese glides across the almost empty upper sky above the quiet jetty.",
+      "method": "image+code",
+      "images": [
+        "s08_spring_thaw"
+      ],
+      "why": "Controlled upward camera drift, layered rising mist veils, and exact slow V-formation geese animation over vast negative space are cleaner and cheaper in code."
+    },
+    {
+      "id": "s09",
+      "start": 68.0,
+      "end": 76.0,
+      "what": "Act III (The Elder Returns): Years later, an elderly woman—still wearing the faded slate-blue dress beneath a dark coat—walks slowly down the long empty jetty with a wooden cane, dwarfed by an immense pale sky.",
+      "method": "video+code",
+      "images": [
+        "s09_elder_jetty_walk"
+      ],
+      "clips": [
+        "c05_elder_walk"
+      ],
+      "why": "Measured frail walking cadence with a cane and subtle coat movement require Gemini Omni 1.1 Flash anchored to the elderly jetty still."
+    },
+    {
+      "id": "s10",
+      "start": 76.0,
+      "end": 84.5,
+      "what": "Act III (The Receded Tidal Flat): Beyond the pier's end, the tide has receded completely into a vast glassy tidal flat; her tiny silhouette steps onto wet silt and walks out into the mist toward the weathered wooden rowboat half-buried in smooth wet sand.",
+      "method": "image+code",
+      "images": [
+        "s10_tidal_flat_boat"
+      ],
+      "why": "Vast mirror-flat reflection and exact spatial placement of the distant half-buried skiff stay stable on a painted plate with slow pan, mist drift, and code silt shimmer."
+    },
+    {
+      "id": "s11",
+      "start": 84.5,
+      "end": 92.5,
+      "what": "Act III (Curled in the Hull): Beside the weathered rowboat half-buried in wet sand, she rests her hand gently on the scarred bow, climbs inside, and curls up in the hull—her muted slate-blue dress the single quiet heartbeat of color.",
+      "method": "video+code",
+      "images": [
+        "s11_rowboat_curl"
+      ],
+      "clips": [
+        "c06_boat_rest"
+      ],
+      "why": "Emotional physical choreography of hand touching wood, stepping into the hull, and curling down demands Gemini Omni 1.1 Flash from an approved still."
+    },
+    {
+      "id": "s12",
+      "start": 92.5,
+      "end": 100.5,
+      "what": "Act III (Out of the Light): Pale mist swirls softly around the stranded boat; a second silhouette in an espresso-brown coat walks gently out of the luminous light, and she rises—young again in hand-tinted memory—to meet him.",
+      "method": "video+code",
+      "images": [
+        "s12_reunion_mist"
+      ],
+      "clips": [
+        "c07_reunion_rise"
+      ],
+      "why": "Poetic emergence from luminous mist and fluid transformation of her rising young again require Gemini Omni 1.1 Flash paired with soft code mist layers."
+    },
+    {
+      "id": "s13",
+      "start": 100.5,
+      "end": 110.0,
+      "what": "Act III (Walking Together): Wide across the luminous glassy tidal flat; the two tiny figures in espresso coat and slate-blue dress walk together into the pale sky and mirror water (0–8 s clip), dissolving softly into bright mist over the final 1.5 s.",
+      "method": "video+code",
+      "images": [
+        "s13_walk_into_light"
+      ],
+      "clips": [
+        "c08_together_horizon"
+      ],
+      "why": "Two-figure organic walking cadence and mirrored water reflections into pale light belong to Gemini Omni (8 s), with code handling the luminous transition."
+    },
+    {
+      "id": "s14",
+      "start": 110.0,
+      "end": 120.0,
+      "what": "Coda & Title: Wide shot of the empty weathered jetty and vast glassy water; a single tiny off-white paper boat drifts slowly across the mirror surface in code while minimalist serif title STILL WATER appears off-center in negative space and fades to warm off-white paper grain.",
+      "method": "image+code",
+      "images": [
+        "s14_coda_paper_boat"
+      ],
+      "why": "Exact minimalist typography (STILL WATER in Instrument Serif), calm drifting paper boat, and clean paper-grain fadeout must be drawn deterministically in code over a serene empty plate."
+    }
+  ]
+}

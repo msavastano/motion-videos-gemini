@@ -1,0 +1,9 @@
+{
+ "hash": "d0645b14a74d4022",
+ "id": "bg_night",
+ "model": "gemini-nano-banana-2.1",
+ "prompt": "Vast nocturnal sea of sculpted indigo and muted lilac clouds (#141b33, #323c63) illuminated from above by a large crisp luminous full moon in the upper right quadrant, pale silver-blue moonlit cloud edges (#9eb6e0), delicate scattered winter stars across the deep indigo sky, dark jagged distant mountain ridge silhouettes along the very bottom edge, sweeping open night sky, background plate.\n\nStyle: Hand-painted Studio Ghibli theatrical anime background gouache painting in the tradition of Princess Mononoke and Castle in the Sky, visible matte gouache brushwork, layered mineral pigments, crisp atmospheric depth, warm sunlit highlights and cool tinted shadows, widescreen 16:9 composition, NO text, NO people, NO dragons, NO creatures, empty open sky room for foreground 2D animation.",
+ "aspect_ratio": "16:9",
+ "image_size": "2K",
+ "refs": []
+}

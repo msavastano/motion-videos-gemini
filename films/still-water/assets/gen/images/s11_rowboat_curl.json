@@ -1,0 +1,13 @@
+{
+ "hash": "1e98330a13b7f57b",
+ "id": "s11_rowboat_curl",
+ "model": "gemini-nano-banana-2.1",
+ "prompt": "Medium-wide grounded composition out on the vast smooth wet sepia tidal flat (#8C735B, #6B5344) under an expansive misty pale-blue sky (#C8D6DE, #EFECE4), no pier in frame. Tilted and half-buried in wet tidal sand sits the scarred, weathered narrow wooden rowboat skiff (#2B1E17, #6B5344) matching the first and third reference images. Standing right beside its wooden bow, the frail white-haired elderly woman from the second and third reference images\u2014in her long open dark espresso-charcoal coat (#2B1E17, #14100E) over her faded muted slate-blue dress (#5A7385), the single quiet heartbeat of color, her slender wooden cane leaning softly against the hull\u2014rests one wrinkled hand tenderly on the weathered bow timber. Approved first_frame still for curling into the hull.\n\nStyle: Faded, hand-tinted memory brought gently to life; minimalist tactile 2D ink-and-charcoal wash animation on textured warm off-white archival paper (#EFECE4); restrained monochrome palette of earthy sepia (#6B5344, #8C735B), deep espresso brown (#2B1E17), stark inky black (#14100E), and misty pale blue washes (#C8D6DE); vast unbroken negative space of pale sky, glassy water, or winter snow dwarfing small human figures; delicate charcoal shadow smudges and fine hand-drawn ink linework; soft diffused overcast coastal mist light; strictly no text, no letters, no numbers, no logos, no borders, no frames.",
+ "aspect_ratio": "16:9",
+ "image_size": "2K",
+ "refs": [
+  "assets/gen/images/s03_skiff_departure.jpg",
+  "assets/gen/images/s09_elder_jetty_walk.jpg",
+  "assets/gen/images/s10_tidal_flat_boat.jpg"
+ ]
+}

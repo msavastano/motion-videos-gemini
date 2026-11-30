@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><title>Hearthwing</title><link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Display;src:url(assets/fonts/Fraunces.woff2) format('woff2');font-weight:100 900;font-style:normal}
+@font-face{font-family:UI;src:url(assets/fonts/space-grotesk-latin-500-normal.woff2) format('woff2');font-weight:500;font-style:normal}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden;background:#0b0d14}
+canvas{display:block;width:100%;height:100%}
+</style>
+<canvas id="c"></canvas>
+<script type="module">import{boot}from'./src/film.js';boot(document.getElementById('c'));</script>

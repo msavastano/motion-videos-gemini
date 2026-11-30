@@ -1,0 +1,9 @@
+{
+ "hash": "fb5541ba00112bd9",
+ "id": "bg_dawn",
+ "model": "gemini-nano-banana-2.1",
+ "prompt": "Vast high-altitude winter volcanic caldera and distant snow-dusted jagged mountain peaks at first light of dawn, pale apricot-gold glow along the low horizon (#f4c28c), slate-violet morning mist (#4d4a68) pooling in the deep valley below, wide luminous pale sky across the upper two-thirds, serene monumental atmosphere, background plate.\n\nStyle: Hand-painted Studio Ghibli theatrical anime background gouache painting in the tradition of Princess Mononoke and Castle in the Sky, visible matte gouache brushwork, layered mineral pigments, crisp atmospheric depth, warm sunlit highlights and cool tinted shadows, widescreen 16:9 composition, NO text, NO people, NO dragons, NO creatures, empty open sky room for foreground 2D animation.",
+ "aspect_ratio": "16:9",
+ "image_size": "2K",
+ "refs": []
+}

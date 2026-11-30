@@ -1,0 +1,9 @@
+{
+ "hash": "dfc3b6b38ecba05e",
+ "id": "bg_valley",
+ "model": "gemini-nano-banana-2.1",
+ "prompt": "Sweeping aerial high-altitude view looking down across a vast alpine mountain valley in crisp clear morning light, patchwork of snow-dusted meadows, deep spruce-green cedar forests (#2c5045), a winding silver glacial river, distant sunlit pale rock peaks (#e8d8be), bright clear morning sky (#6ca6d9) with a massive towering cream-and-slate cumulus storm bank rising along the far right horizon, background plate.\n\nStyle: Hand-painted Studio Ghibli theatrical anime background gouache painting in the tradition of Princess Mononoke and Castle in the Sky, visible matte gouache brushwork, layered mineral pigments, crisp atmospheric depth, warm sunlit highlights and cool tinted shadows, widescreen 16:9 composition, NO text, NO people, NO dragons, NO creatures, empty open sky room for foreground 2D animation.",
+ "aspect_ratio": "16:9",
+ "image_size": "2K",
+ "refs": []
+}

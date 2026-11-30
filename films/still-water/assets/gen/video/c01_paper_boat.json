@@ -1,0 +1,13 @@
+{
+ "hash": "f91359a02bcd49a1",
+ "id": "c01_paper_boat",
+ "model": "gemini-omni-1.1-flash",
+ "prompt": "Locked-off close-up 2D hand-inked animation on warm off-white paper (#EFECE4). Hands gently set a tiny folded white origami paper boat onto an open palm in soft overcast coastal light; delicate linework, calm subtle cloth and finger movement.",
+ "seconds": 6,
+ "resolution": "720p",
+ "aspect_ratio": "16:9",
+ "first_frame": "assets\\gen\\images\\s02_paper_boat_hands.jpg",
+ "last_frame": "",
+ "refs": [],
+ "interaction_id": "v1_Chdid0lGYTdfYUs5S0V1TVlQb2Z2eDZBdxIXYndJRmE3X2FLOUtFdU1ZUG9mdng2QXc"
+}

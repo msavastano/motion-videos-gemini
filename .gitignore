@@ -22,3 +22,21 @@ films/*/out/*
 films/three-presents/prep/
 films/three-presents/audio/*.wav
 films/three-presents/blender/*.blend
+# HEARTHWING: regenerable renders, clip frames, decoded audio and the rebuilt .blend
+films/hearthwing/prep/
+films/hearthwing/audio/*.wav
+films/hearthwing/blender/*.blend
+# STILL WATER: regenerable renders, clip frames, decoded audio and the rebuilt .blend
+films/still-water/prep/
+films/still-water/audio/*.wav
+films/still-water/blender/*.blend
+# FROM NEURON TO TRANSFORMER: regenerable renders, clip frames, decoded audio and the rebuilt .blend
+films/whiteboard-ai/prep/
+films/whiteboard-ai/audio/*.wav
+films/whiteboard-ai/blender/*.blend
+# THE LONG SHORE: regenerable renders, clip frames, decoded audio and the rebuilt .blend
+films/the-long-shore/prep/
+films/the-long-shore/audio/*.wav
+films/the-long-shore/blender/*.blend
+
+films/hearthwing/out/final.mp4

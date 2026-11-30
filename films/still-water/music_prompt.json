@@ -1,0 +1,21 @@
+{
+  "model": "lyria-3-pro-preview",
+  "takes": [
+    {
+      "id": "take1_waltz_intimate",
+      "prompt": "Instrumental, no vocals, no drums, no percussion. Sparse, deeply intimate chamber film score at 68 BPM in a meditative slow 3/4 waltz pulse in D minor resolving warmly to D major. Close-mic solo felt piano with soft hammer warmth and subtle vinyl and wooden room tone, paired with an expressive solo cello. Structure over 120 seconds: 0-24 seconds delicate, unhurried solo felt piano with generous open space between phrases; 24-68 seconds expressive solo cello enters with quiet ache and breathy wind-like sustain woven gently beneath sparse piano chords, thinning slightly around 45-58 seconds into wintry stillness; 68-110 seconds tender emotional swell as cello and piano intertwine in rising legato phrasing and reach a luminous, forgiving D major harmonic resolution around 93-108 seconds; 110-120 seconds stripping back to solitary single felt piano notes fading softly into silence."
+    },
+    {
+      "id": "take2_rubato_cello",
+      "prompt": "Instrumental, no vocals, no drums, no percussion. Faded, poetic hand-tinted memory score at 66 BPM with a gentle rubato slow waltz sway in A minor modulating tenderly to A major. Intimate solo felt piano and warm, lyrical solo cello recorded close in a quiet wooden room with subtle analog vinyl warmth and natural bow-hair resonance. Structure over 120 seconds: 0-24 seconds fragile, sparse felt piano notes leaving quiet air for silence; 24-68 seconds solo cello enters low and aching with long wind-like sustained tones and delicate harmonic sighing while piano traces slow hesitant arpeggios; 68-110 seconds a gradual heartfelt swell carrying cello melody and warm piano voicings into a glowing, peaceful A major reunion resolution; 110-120 seconds lonely single high-and-mid piano notes lingering and fading completely into stillness."
+    },
+    {
+      "id": "take3_measured_pulse",
+      "prompt": "Instrumental, no vocals, no drums, no percussion. Minimalist contemplative acoustic duet at 70 BPM in a steady meditative slow 3/4 waltz pulse in E minor resolving to E major. Muted solo felt piano with soft pedal warmth, expressive solo cello, and subtle intimate room and vinyl ambience. Structure over 120 seconds: 0-24 seconds gentle recurring three-beat felt piano motif with soft breathy pauses; 24-68 seconds lyrical solo cello rises smoothly on long sustained tones evoking coastal mist and turning seasons over the steady piano pulse; 68-110 seconds warm harmonic expansion with cello climbing into its tender upper register and piano blooming into open resonant chords for a serene reunion crest; 110-120 seconds dissolving back to bare, unhurried single piano notes trailing off into quiet stillness."
+    },
+    {
+      "id": "take4_spare_echo",
+      "prompt": "Instrumental, no vocals, no drums, no percussion. Ultra-sparse, atmospheric minimalist chamber score at 65 BPM with a delicate rubato waltz feel in C minor resolving softly to C major. Solo felt piano with soft felt-muted transient decay, subtle vintage vinyl and room warmth, and weeping solo cello. Structure over 120 seconds: 0-24 seconds solitary, wide-spaced felt piano notes hanging gently in quiet air; 24-68 seconds solo cello slips in quietly with mournful sustained notes and soft wind-like sul-tasto swells; 68-110 seconds slow luminous harmonic lift as piano and cello join in tender unison and resolve peacefully into warm C major stillness; 110-120 seconds isolated single felt piano notes echoing faintly and fading into complete silence."
+    }
+  ]
+}

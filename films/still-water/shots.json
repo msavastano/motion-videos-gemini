@@ -1,0 +1,175 @@
+{
+  "image_model": "gemini-nano-banana-2.1",
+  "video_model": "gemini-omni-1.1-flash",
+  "aspect_ratio": "16:9",
+  "image_size": "2K",
+  "video_resolution": "720p",
+  "clip_seconds": 8,
+  "style": "Faded, hand-tinted memory brought gently to life; minimalist tactile 2D ink-and-charcoal wash animation on textured warm off-white archival paper (#EFECE4); restrained monochrome palette of earthy sepia (#6B5344, #8C735B), deep espresso brown (#2B1E17), stark inky black (#14100E), and misty pale blue washes (#C8D6DE); vast unbroken negative space of pale sky, glassy water, or winter snow dwarfing small human figures; delicate charcoal shadow smudges and fine hand-drawn ink linework; soft diffused overcast coastal mist light; strictly no text, no letters, no numbers, no logos, no borders, no frames.",
+  "video_style": "Faded, hand-tinted memory; minimalist tactile 2D ink-and-charcoal wash animation on textured warm off-white archival paper (#EFECE4), earthy sepia (#6B5344, #8C735B), deep espresso brown (#2B1E17), stark inky black (#14100E), and misty pale blue washes (#C8D6DE), with a single muted slate-blue tint (#5A7385) strictly on the woman's dress; vast negative space, slow steady contemplative camera, delicate subtle organic motion, soft overcast coastal mist light. Strictly no text, no letters, no numbers, no captions, no borders.",
+  "negative_prompt": "text, letters, numbers, captions, titles, logos, watermarks, borders, frames, bright saturated colors, neon colors, glossy 3D CGI, photorealism, sudden cuts, camera shake",
+  "images": [
+    {
+      "id": "s01_jetty_wide",
+      "prompt": "Extreme wide eye-level widescreen background plate with a low horizon at the lower third so vast unbroken misty pale-blue sky (#C8D6DE) and warm off-white archival paper ground (#EFECE4) fill the upper two-thirds above calm mirror-glass coastal water. A long, narrow weathered wooden jetty (#2B1E17, #6B5344) on dark inky pilings extends from the lower-left toward the center-right. At the far end of the pier stand two tiny, distant human silhouettes dwarfed by the immense empty sky and water: a slender man in a long deep espresso-brown coat (#2B1E17) and a young woman beside him wearing a simple muted slate-blue knee-length dress (#5A7385), the single quiet splash of slate-blue in an otherwise monochrome sepia-and-inky-wash world. Soft morning coastal mist veils along the distant horizon, background plate with open room for slow push-in."
+    },
+    {
+      "id": "s02_paper_boat_hands",
+      "refs": [
+        "assets/gen/images/s01_jetty_wide.jpg"
+      ],
+      "prompt": "Intimate ink-and-charcoal wash close-up matching the palette, paper texture, and clothing tones of the reference image, framed slightly off-center against soft pale-blue and warm off-white misty water wash (#C8D6DE, #EFECE4). A man's weathered hands emerging from a deep espresso-brown coat cuff (#2B1E17) gently finish folding a tiny crisp boat from plain unprinted blank warm off-white paper (#EFECE4) with fine sepia crease lines, placing it just above a young woman's upturned open palm, with a subtle cloth fold of her muted slate-blue dress (#5A7385) visible softly at the lower frame edge as the sole muted color accent. Approved first_frame still for gentle hand animation."
+    },
+    {
+      "id": "s03_skiff_departure",
+      "refs": [
+        "assets/gen/images/s01_jetty_wide.jpg"
+      ],
+      "prompt": "Wide side-angled widescreen composition matching the weathered wooden jetty (#2B1E17, #6B5344), young woman in muted slate-blue dress (#5A7385), and man in deep espresso-brown coat (#2B1E17) from the reference image, viewed from near the jetty's end while preserving vast unbroken pale-blue sky (#C8D6DE) and luminous pale sepia mist (#8C735B, #EFECE4) across the upper and right expanse. On the left pier edge, the young woman in her muted slate-blue dress (#5A7385)—the single quiet splash of slate-blue—stands small and still holding the tiny plain off-white paper boat cupped in her palms. Just beside the jetty edge in calm glassy water sits a narrow weathered wooden rowboat skiff (#2B1E17, #6B5344) with wooden oars, the man in his deep espresso-brown coat stepping aboard facing right toward the open sepia mist. Approved first_frame still and hero anchor plate for the wooden skiff."
+    },
+    {
+      "id": "s04_autumn_wind",
+      "refs": [
+        "assets/gen/images/s01_jetty_wide.jpg"
+      ],
+      "prompt": "Medium-wide low-horizon widescreen composition along the same weathered dark espresso wooden jetty (#2B1E17, #6B5344) and matching the woman's muted slate-blue dress (#5A7385) from the reference image, immense unbroken pale-blue and muted sepia overcast sky (#C8D6DE, #EFECE4) filling the upper two-thirds. Alone near a tall weathered timber piling on the pier, the woman in her muted slate-blue dress (#5A7385)—the sole muted accent color—stands small in autumn wind, bending gently with both hands holding a small dark iron-and-glass lantern lit from within by a faint pale off-white cream glow (#EFECE4) edged in warm sepia (#8C735B). Sparse dry sepia autumn leaves (#8C735B, #6B5344) drift softly over wind-brushed ink-washed water. Approved first_frame still for autumn wind and lantern placement."
+    },
+    {
+      "id": "s05_autumn_lantern_wide",
+      "refs": [
+        "assets/gen/images/s01_jetty_wide.jpg",
+        "assets/gen/images/s04_autumn_wind.jpg"
+      ],
+      "prompt": "Extreme wide distant twilight plate matching the weathered wooden jetty (#2B1E17) and tall end piling from the reference images, dwarfed beneath vast gathering earthy sepia and misty pale-blue dusk sky (#8C735B, #6B5344, #C8D6DE) and smooth darkened ink water. Far out near the pier's end, the woman stands motionless as a tiny silhouette in her muted slate-blue dress (#5A7385), the sole quiet note of slate-blue, beside the tall timber piling where the small dark lantern rests faithfully with a faint pinprick of pale off-white cream light (#EFECE4). Generous unbroken negative sky and water space for slow pullback and drifting autumn leaves in code."
+    },
+    {
+      "id": "s06_winter_snow",
+      "refs": [
+        "assets/gen/images/s01_jetty_wide.jpg",
+        "assets/gen/images/s04_autumn_wind.jpg"
+      ],
+      "prompt": "Wide winter coastal widescreen frame keeping the exact weathered wooden jetty (#2B1E17) geometry from the reference images, with low horizon beneath an immense pale-blue winter sky (#C8D6DE) and textured off-white archival paper ground (#EFECE4). Stark off-white snow (#EFECE4) blankets a coastal shoreline bank at the left edge where the jetty begins and caps the dark wooden jetty planks (#2B1E17) in sharp contrast against still, deep inky black water (#14100E). Near the end of the snow-dusted jetty, the woman—older now in middle age, her posture visibly stooped, silver-streaked dark hair tucked under a heavy dark charcoal-espresso shawl (#2B1E17, #14100E) wrapping her shoulders and torso—stands quietly facing the empty horizon, only the faded muted slate-blue hem of her dress (#5A7385) visible beneath the dark shawl as the sole quiet color note. Approved first_frame still for winter waiting."
+    },
+    {
+      "id": "s07_winter_stillness",
+      "refs": [
+        "assets/gen/images/s06_winter_snow.jpg",
+        "assets/gen/images/s01_jetty_wide.jpg"
+      ],
+      "prompt": "Minimalist high-contrast extreme wide winter plate echoing the snowy shoreline, snow-capped weathered wooden jetty (#2B1E17), deep inky black water (#14100E), and dark-shawled stooped woman from the reference image, now seen from much farther away so an immense, empty pale-blue sky void (#C8D6DE) fills eighty percent of the frame above a clean low band of stark off-white shore snow (#EFECE4) and narrow ribbon of inky black water (#14100E). Reduced to a tiny quiet vertical silhouette on the snow-rimmed wooden jetty, the middle-aged woman stands alone wrapped in her dark charcoal shawl (#14100E, #2B1E17) with a subtle sliver of faded muted slate-blue dress hem (#5A7385) at her ankles as the single trace of color. Vast uncluttered negative space prepared for deterministic snowfall in code."
+    },
+    {
+      "id": "s08_spring_thaw",
+      "refs": [
+        "assets/gen/images/s01_jetty_wide.jpg",
+        "assets/gen/images/s07_winter_stillness.jpg"
+      ],
+      "prompt": "Wide contemplative low-horizon spring thaw background plate matching the weathered wooden jetty (#2B1E17, #6B5344) and left shoreline from the reference images, but with the pier completely deserted and empty of any people or silhouettes. Thin melting silver-sepia shore ice and receding snow patches (#8C735B, #EFECE4) soften into wet reflective pools along the left bank while luminous pale mist bands begin to lift off the softening glassy water. Completely empty pier with zero people standing on it, zero human figures, and a completely clear unbroken misty pale-blue and warm off-white upper sky (#C8D6DE, #EFECE4) filling the upper two-thirds with vast quiet empty negative space reserved for animated elements in code."
+    },
+    {
+      "id": "s09_elder_jetty_walk",
+      "refs": [
+        "assets/gen/images/s01_jetty_wide.jpg",
+        "assets/gen/images/s06_winter_snow.jpg"
+      ],
+      "prompt": "Long wide side-angle view spanning the full snow-free, bare weathered dark espresso wooden jetty (#2B1E17, #6B5344) from the first reference image, seventy-five percent of the frame dominated by an immense pale-blue and warm off-white sky (#C8D6DE, #EFECE4) above calm glassy coastal water. Years later in mild overcast light, the woman from the second reference image—now much older, a frail elderly woman with white hair swept neatly up and stooped shoulders—wearing a long open dark espresso-charcoal coat (#2B1E17, #14100E) over her faded muted slate-blue dress (#5A7385), the single quiet muted accent, walks slowly mid-way down the long empty pier leaning on a slender weathered wooden cane. Approved first_frame still and hero anchor plate for the elderly woman."
+    },
+    {
+      "id": "s10_tidal_flat_boat",
+      "refs": [
+        "assets/gen/images/s03_skiff_departure.jpg",
+        "assets/gen/images/s09_elder_jetty_walk.jpg"
+      ],
+      "prompt": "Extreme wide panoramic vista looking out past the weathered wooden jetty's end (#2B1E17) where the tide has receded completely into a boundless mirror-smooth tidal flat of glistening wet sepia-silver silt (#8C735B, #6B5344) merging softly into luminous pale-blue coastal mist (#C8D6DE, #EFECE4). Only one person is in the scene: near the lower-left pier pilings, the frail elderly woman from the second reference image—tiny silhouette in her long dark coat over faded muted slate-blue dress (#5A7385), walking with her slender wooden cane—steps onto wet sand, crossing out toward the center-right distance where the exact narrow weathered wooden rowboat skiff (#2B1E17, #6B5344) from the first reference image sits empty, tilted and half-buried in smooth wet tidal sand, faintly mirrored on the sheen of receding silt. Wide background plate and hero anchor for the stranded skiff."
+    },
+    {
+      "id": "s11_rowboat_curl",
+      "refs": [
+        "assets/gen/images/s03_skiff_departure.jpg",
+        "assets/gen/images/s09_elder_jetty_walk.jpg",
+        "assets/gen/images/s10_tidal_flat_boat.jpg"
+      ],
+      "prompt": "Medium-wide grounded composition out on the vast smooth wet sepia tidal flat (#8C735B, #6B5344) under an expansive misty pale-blue sky (#C8D6DE, #EFECE4), no pier in frame. Tilted and half-buried in wet tidal sand sits the scarred, weathered narrow wooden rowboat skiff (#2B1E17, #6B5344) matching the first and third reference images. Standing right beside its wooden bow, the frail white-haired elderly woman from the second and third reference images—in her long open dark espresso-charcoal coat (#2B1E17, #14100E) over her faded muted slate-blue dress (#5A7385), the single quiet heartbeat of color, her slender wooden cane leaning softly against the hull—rests one wrinkled hand tenderly on the weathered bow timber. Approved first_frame still for curling into the hull."
+    },
+    {
+      "id": "s12_reunion_mist",
+      "refs": [
+        "assets/gen/images/s11_rowboat_curl.jpg",
+        "assets/gen/images/s01_jetty_wide.jpg",
+        "assets/gen/images/s03_skiff_departure.jpg"
+      ],
+      "prompt": "Contemplative wide widescreen frame out on the open wet reflective tidal flat (#8C735B) with no pier in frame, centered softly on the weathered wooden rowboat skiff (#2B1E17, #6B5344) from the first reference image half-buried in smooth wet sand and surrounded by vast luminous pale-blue and warm off-white mist (#C8D6DE, #EFECE4). Now curled peacefully inside the shadowed timber hull lies the woman wrapped in her muted slate-blue dress (#5A7385), the single quiet touch of slate-blue, as soft pale mist swirls tenderly around the gunwales. Further back inside the luminous misty distance stands a second calm silhouette—the man in his long deep espresso-brown coat (#2B1E17) matching the second and third reference images—walking quietly toward the stranded boat out of the pale light. Approved first_frame still for the memory reunion."
+    },
+    {
+      "id": "s13_walk_into_light",
+      "refs": [
+        "assets/gen/images/s01_jetty_wide.jpg",
+        "assets/gen/images/s10_tidal_flat_boat.jpg",
+        "assets/gen/images/s12_reunion_mist.jpg"
+      ],
+      "prompt": "Extreme wide ethereal composition across the open boundless mirror-glass wet tidal flat (#8C735B, #C8D6DE, #EFECE4) from the second and third reference images, dissolving seamlessly into an immense luminous pale-blue and warm off-white sky (#C8D6DE, #EFECE4) with no hard horizon line, no pier, and no wooden rowboat anywhere in frame. Seen from behind at tiny miniature scale near the lower-center third against the vast radiant emptiness, the exact two young figures from the first reference image stand close side by side: the man in his long deep espresso-brown coat (#2B1E17) and the young woman in her muted slate-blue knee-length dress (#5A7385), the single quiet muted accent, delicate mirrored reflections stretching softly beneath their feet across the thin water sheen as they face away into the luminous mist. Approved first_frame still for walking into the light."
+    },
+    {
+      "id": "s14_coda_paper_boat",
+      "refs": [
+        "assets/gen/images/s01_jetty_wide.jpg"
+      ],
+      "prompt": "Extreme wide serene eye-level background plate matching the exact empty weathered wooden jetty (#2B1E17, #6B5344), horizon height, and luminous misty pale-blue and warm off-white sky (#C8D6DE, #EFECE4) from the reference image, but with the pier completely deserted and empty of any people or figures. Calm unbroken mirror-glass water fills the lower foreground with generous quiet open pale-sky negative space across the upper-left and center-upper expanse reserved for code typography. Completely empty scene: zero people standing on the jetty, zero silhouettes, zero boats in the water, zero lanterns, strictly monochrome sepia, espresso brown, inky black, pale blue mist, and warm off-white paper."
+    }
+  ],
+  "clips": [
+    {
+      "id": "c01_paper_boat",
+      "first_frame": "s02_paper_boat_hands",
+      "seconds": 6,
+      "style": "",
+      "negative_prompt": "text, letters, numbers, captions, logos, borders",
+      "prompt": "Locked-off close-up 2D hand-inked animation on warm off-white paper (#EFECE4). Hands gently set a tiny folded white origami paper boat onto an open palm in soft overcast coastal light; delicate linework, calm subtle cloth and finger movement."
+    },
+    {
+      "id": "c02_skiff_rowing",
+      "first_frame": "s03_skiff_departure",
+      "seconds": 8,
+      "prompt": "Slow steady wide camera holding on the weathered wooden jetty; the young woman in her muted slate-blue dress stands still on the left pier edge clutching the tiny off-white paper boat as the man in the deep espresso-brown coat steps cleanly into the narrow wooden skiff and rows quietly toward the right with unhurried oar strokes, delicate ink ripples trailing behind the stern as oarsman and skiff recede gradually until disappearing softly into luminous pale sepia mist."
+    },
+    {
+      "id": "c03_autumn_flutter",
+      "first_frame": "s04_autumn_wind",
+      "seconds": 8,
+      "prompt": "Slow, unhurried lateral camera drift along the weathered wooden jetty; brisk autumn wind ripples the skirt of the woman's muted slate-blue dress and sweeps sparse dry sepia leaves across the dark water as she bends calmly to set the small dark lantern with its faint pale cream glow down onto the wooden pier end beside the tall timber piling, then straightens into quiet stillness."
+    },
+    {
+      "id": "c04_winter_waiting",
+      "first_frame": "s06_winter_snow",
+      "seconds": 8,
+      "prompt": "Very slow contemplative push-in across stark white winter shore snow and dark inky water; sparse light snowflakes drift gently past the snow-dusted jetty while the slightly stooped woman, wrapped in a dark charcoal shawl over her faded muted slate-blue dress hem, stands motionless facing the horizon as cold coastal air stirs the hem of her shawl and her breath drifts faintly pale."
+    },
+    {
+      "id": "c05_elder_walk",
+      "first_frame": "s09_elder_jetty_walk",
+      "seconds": 8,
+      "prompt": "Locked-off stationary wide camera keeping the exact diagonal weathered wooden jetty perspective fixed in frame; the white-haired elderly woman in her dark coat over the faded muted slate-blue dress walks slowly forward along the wooden planks toward the far right end of the jetty, taking small measured steps with her slender wooden cane under the vast calm pale sky."
+    },
+    {
+      "id": "c06_boat_rest",
+      "first_frame": "s11_rowboat_curl",
+      "seconds": 8,
+      "prompt": "Steady locked-off medium-wide camera in soft coastal mist light; beside the weathered wooden rowboat resting on smooth wet tidal sand, the white-haired older woman in her dark coat and muted slate-blue dress rests one hand gently on the wooden bow, steps carefully over the gunwale into the boat, and sits tucked comfortably on the wooden bench inside the hull looking calmly out into the soft mist."
+    },
+    {
+      "id": "c07_reunion_rise",
+      "first_frame": "s12_reunion_mist",
+      "refs": [
+        "s13_walk_into_light"
+      ],
+      "seconds": 8,
+      "prompt": "Slow luminous ease-in as pale coastal mist swirls softly around the stranded wooden rowboat; the calm silhouette of the man in his deep espresso-brown coat walks gently forward out of the bright misty distance while the figure curled in the hull slowly rises—transformed gracefully into the young woman from <IMAGE_REF_0> in her flowing muted slate-blue dress—stepping lightly out onto the wet sand to face him."
+    },
+    {
+      "id": "c08_together_horizon",
+      "first_frame": "s13_walk_into_light",
+      "seconds": 8,
+      "prompt": "Calm locked-off extreme wide camera across the boundless glassy tidal flat; the two small figures—the man in his deep espresso-brown coat and the young woman in her muted slate-blue dress—walk slowly away from camera side by side into the luminous pale sky and mirror water, their faint reflections trailing peacefully beneath them until both silhouettes soften into bright mist."
+    }
+  ]
+}

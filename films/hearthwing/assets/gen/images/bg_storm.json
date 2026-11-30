@@ -1,0 +1,9 @@
+{
+ "hash": "482859c9831408b4",
+ "id": "bg_storm",
+ "model": "gemini-nano-banana-2.1",
+ "prompt": "Inside a colossal winter alpine thunderstorm sky, towering sculpted churning thunderhead clouds painted in deep slate-blue (#232d42) and midnight indigo (#161c2e) with cold silver-blue interior light pockets, dramatic diagonal atmospheric gloom, open turbulent central channel for a foreground flying creature, background plate.\n\nStyle: Hand-painted Studio Ghibli theatrical anime background gouache painting in the tradition of Princess Mononoke and Castle in the Sky, visible matte gouache brushwork, layered mineral pigments, crisp atmospheric depth, warm sunlit highlights and cool tinted shadows, widescreen 16:9 composition, NO text, NO people, NO dragons, NO creatures, empty open sky room for foreground 2D animation.",
+ "aspect_ratio": "16:9",
+ "image_size": "2K",
+ "refs": []
+}

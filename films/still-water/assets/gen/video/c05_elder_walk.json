@@ -1,0 +1,13 @@
+{
+ "hash": "fc989b0e4398337c",
+ "id": "c05_elder_walk",
+ "model": "gemini-omni-1.1-flash",
+ "prompt": "Locked-off stationary wide camera keeping the exact diagonal weathered wooden jetty perspective fixed in frame; the white-haired elderly woman in her dark coat over the faded muted slate-blue dress walks slowly forward along the wooden planks toward the far right end of the jetty, taking small measured steps with her slender wooden cane under the vast calm pale sky. Faded, hand-tinted memory; minimalist tactile 2D ink-and-charcoal wash animation on textured warm off-white archival paper (#EFECE4), earthy sepia (#6B5344, #8C735B), deep espresso brown (#2B1E17), stark inky black (#14100E), and misty pale blue washes (#C8D6DE), with a single muted slate-blue tint (#5A7385) strictly on the woman's dress; vast negative space, slow steady contemplative camera, delicate subtle organic motion, soft overcast coastal mist light. Strictly no text, no letters, no numbers, no captions, no borders.",
+ "seconds": 8,
+ "resolution": "720p",
+ "aspect_ratio": "16:9",
+ "first_frame": "assets\\gen\\images\\s09_elder_jetty_walk.jpg",
+ "last_frame": "",
+ "refs": [],
+ "interaction_id": "v1_ChdEUU1GYTlhb0ZxMmg1Tm9QZ3RQWXdBNBIXRFFNRmE5YW9GcTJoNU5vUGd0UFl3QTQ"
+}

@@ -1,0 +1,8 @@
+{
+ "hash": "ae3a9d8cef474a0b",
+ "id": "take1_cyber_taiko",
+ "model": "lyria-3-clip-preview",
+ "prompt": "Instrumental, no vocals. High-energy dark cyberpunk anime action score at 136 BPM in D minor, blending razor-sharp retro-futuristic synthwave arpeggios, distorted analog bass pulses, and thunderous Japanese taiko drums with industrial metallic percussion. Structure over 20 seconds: 0-4 seconds immediate explosive kinetic sprint with driving synth bass and tight cybernetic percussion; 4-11 seconds darker, heavier, ominous low brassy synth swells and pounding war taiko building suffocating dread and tension; 11-14 seconds relentless accelerating crescendo rising to a colossal, earth-shattering climactic drop; 14-20 seconds sudden transcendent release into glowing, warm ethereal ambient synth pads and shimmering crystalline high harmonics fading peacefully.",
+ "mime": "audio/mpeg",
+ "text": "<instrumental>"
+}
